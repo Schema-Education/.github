@@ -12,7 +12,7 @@ We're also building a model for how early-career designers and product managers 
 
 **Design direction** — From research and discovery through interaction design and design systems, we bring rigorous UX practice to platforms that serve learners at scale.
 
-**Product development** — We work alongside engineering teams to ship — including hands-on contributions to open source projects in the edtech ecosystem.
+**Product development** — We deliver platform development changes — including hands-on contributions to open source projects in the edtech ecosystem.
 
 **Apprenticeships** — We place early-career designers and PMs with edtech organizations, providing mentorship and support as they grow into the industry.
 
@@ -23,4 +23,4 @@ We're also building a model for how early-career designers and product managers 
 - **Website:** [schema.education](https://www.schema.education/)
 - **LinkedIn:** [Schema Education](https://www.linkedin.com/company/schema-education)
 
-We're a small team based in Boston, MA — if you're working on something in the edtech space and want to talk, reach out.
+Our team is spread across San Diego, New York, Boston, and Bogotá — if you're working on something in the edtech space and want to talk, reach out.
